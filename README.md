@@ -88,18 +88,3 @@ if __name__ == "__main__":
 
 영상은 [행, 열, 채널] 순서이며 채널 0, 1, 2는 각각 빨강, 초록, 파랑이다. 예제의 blue_fraction()은 영상 중앙 영역에서 파랑 성분이 빨강과 초록보다 강한 픽셀의 비율을 구한다. 그 비율이 15%를 넘으면 전진 토크를 줄인다. 픽셀 비율은 색 단서로 사용하며 거리는 LiDAR에서 읽는다. 영상은 시뮬레이션 시간 기준 약 10 Hz로 갱신되므로 연속 호출에서 같은 프레임을 받을 수 있다.
 
-#### 실행
-
-두 .py 파일을 Dev Container의 src 폴더에 두고 실행한다. VS Code에서 8080 포트를 전달한 뒤 브라우저에서 접속한다.
-
-```bash
-cd /home/ros/Workspaces/src
-/opt/venv/bin/python self_driving.py --model model/race_stadium.xml --port 8080
-```
-
-전방 RGB 영상도 전달받으려면 컨테이너에서 지원하는 오프스크린 OpenGL 백엔드를 지정하고 --camera를 추가한다. 아래는 EGL을 사용할 수 있는 환경의 예다.
-
-```bash
-MUJOCO_GL=egl /opt/venv/bin/python self_driving.py \
-  --model model/race_stadium.xml --port 8080 --camera
-```
