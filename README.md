@@ -3,7 +3,7 @@
 ## drive () `drive()` 함수 사용법
 ---
 
-학생은 `my_drive.py`의 **`drive()` 함수**에 자율주행 알고리즘을 작성합니다. 공통 모듈 `drive_robot_web_lab.py`가 주행 중 이 함수를 반복 호출하고, 반환된 값을 좌우 바퀴 모터에 적용합니다.
+학생은 `src/self_driving.py`의 **`drive()` 함수**에 자율주행 알고리즘을 작성합니다. 공통 모듈 `drive_robot_web_lab.py`가 주행 중 이 함수를 반복 호출하고, 반환된 값을 좌우 바퀴 모터에 적용합니다.
 
 ```python
 def drive(obs: Observation) -> tuple[float, float]:
