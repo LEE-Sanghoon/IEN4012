@@ -1,6 +1,6 @@
 """학생 실습: LiDAR로 조향하고 전방 카메라로 외벽 색을 확인한다."""
 
-from drive_robot_web_lab import Observation, run
+from drive_robot_lab import Observation, run
 
 
 def blue_fraction(rgb):
