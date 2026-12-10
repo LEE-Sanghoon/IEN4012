@@ -1,5 +1,8 @@
 # 지능로봇의 이해: 자율주행 로봇 실습 
 
+- 과제
+    - [MuJoCo 자율주행 로봇 타임 어택](./mujoco_race_assignment.md)
+
 ## drive () `drive()` 함수 사용법
 ---
 
