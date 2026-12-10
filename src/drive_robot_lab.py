@@ -160,6 +160,7 @@ class Lap:
         before = tuple(data.site_xpos[self.reference, :2])
         self.wheel_friction.update(model, data)
         mujoco.mj_step(model, data)
+        time.sleep(0.001)  # Yield to the viewer thread.
         wall_contact = self.contact_with_wall(data)
         # Refresh site positions after integration for gate crossing interpolation.
         mujoco.mj_kinematics(model, data)
