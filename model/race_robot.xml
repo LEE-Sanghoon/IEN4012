@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <worldbody>
+    <body name="race_robot" pos="0 -3 0.09">
+      <freejoint name="robot_base" />
+      <geom name="robot_chassis" type="box" pos="0 0 0.035" size="0.17 0.12 0.055" mass="1.5" rgba="0.84 0.28 0.10 1" />
+      <site name="race_ref" pos="0 0 0.035" size="0.006" rgba="0 0 0 0" />
+      <geom name="support_front" type="sphere" pos="0.135 0 -0.070" size="0.02" mass="0.02" friction="0.05 0.001 0.0001" priority="2" rgba="0.25 0.25 0.25 1" />
+      <geom name="support_rear" type="sphere" pos="-0.135 0 -0.070" size="0.02" mass="0.02" friction="0.05 0.001 0.0001" priority="2" rgba="0.25 0.25 0.25 1" />
+      <camera name="robot_front_camera" pos="0.174 0 0.075" xyaxes="0 -1 0 0 0 1" fovy="65" />
+      <geom name="lidar_housing" type="cylinder" pos="0.08 0 0.109" size="0.026 0.014" mass="0.04" rgba="0.1 0.1 0.12 1" />
+      <body name="wheel_left" pos="0 0.145 0">
+        <joint name="wheel_left_joint" type="hinge" axis="0 1 0" damping="0.02" />
+        <geom name="wheel_left_tire" type="cylinder" size="0.09 0.020" zaxis="0 1 0" mass="0.20" rgba="0.08 0.08 0.09 1" />
+        <site name="wheel_left_stripe_0" type="box" pos="0.05000000 0.021 0.00000000" size="0.027 0.001 0.004" euler="0 -0.00000000 0" rgba="1 1 1 1" />
+        <site name="wheel_left_stripe_1" type="box" pos="0.00000000 0.021 0.05000000" size="0.027 0.001 0.004" euler="0 -1.57079633 0" rgba="1 1 1 1" />
+        <site name="wheel_left_stripe_2" type="box" pos="-0.05000000 0.021 0.00000000" size="0.027 0.001 0.004" euler="0 -3.14159265 0" rgba="1 1 1 1" />
+        <site name="wheel_left_stripe_3" type="box" pos="-0.00000000 0.021 -0.05000000" size="0.027 0.001 0.004" euler="0 -4.71238898 0" rgba="1 1 1 1" />
+      </body>
+      <body name="wheel_right" pos="0 -0.145 0">
+        <joint name="wheel_right_joint" type="hinge" axis="0 1 0" damping="0.02" />
+        <geom name="wheel_right_tire" type="cylinder" size="0.09 0.020" zaxis="0 1 0" mass="0.20" rgba="0.08 0.08 0.09 1" />
+        <site name="wheel_right_stripe_0" type="box" pos="0.05000000 -0.021 0.00000000" size="0.027 0.001 0.004" euler="0 -0.00000000 0" rgba="1 1 1 1" />
+        <site name="wheel_right_stripe_1" type="box" pos="0.00000000 -0.021 0.05000000" size="0.027 0.001 0.004" euler="0 -1.57079633 0" rgba="1 1 1 1" />
+        <site name="wheel_right_stripe_2" type="box" pos="-0.05000000 -0.021 0.00000000" size="0.027 0.001 0.004" euler="0 -3.14159265 0" rgba="1 1 1 1" />
+        <site name="wheel_right_stripe_3" type="box" pos="-0.00000000 -0.021 -0.05000000" size="0.027 0.001 0.004" euler="0 -4.71238898 0" rgba="1 1 1 1" />
+      </body>
+      <site name="lidar_ray_00" pos="0.08 0 0.128" size="0.001" zaxis="0.00000000 -1.00000000 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_01" pos="0.08 0 0.128" size="0.001" zaxis="0.17364818 -0.98480775 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_02" pos="0.08 0 0.128" size="0.001" zaxis="0.34202014 -0.93969262 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_03" pos="0.08 0 0.128" size="0.001" zaxis="0.50000000 -0.86602540 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_04" pos="0.08 0 0.128" size="0.001" zaxis="0.64278761 -0.76604444 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_05" pos="0.08 0 0.128" size="0.001" zaxis="0.76604444 -0.64278761 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_06" pos="0.08 0 0.128" size="0.001" zaxis="0.86602540 -0.50000000 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_07" pos="0.08 0 0.128" size="0.001" zaxis="0.93969262 -0.34202014 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_08" pos="0.08 0 0.128" size="0.001" zaxis="0.98480775 -0.17364818 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_09" pos="0.08 0 0.128" size="0.001" zaxis="1.00000000 0.00000000 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_10" pos="0.08 0 0.128" size="0.001" zaxis="0.98480775 0.17364818 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_11" pos="0.08 0 0.128" size="0.001" zaxis="0.93969262 0.34202014 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_12" pos="0.08 0 0.128" size="0.001" zaxis="0.86602540 0.50000000 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_13" pos="0.08 0 0.128" size="0.001" zaxis="0.76604444 0.64278761 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_14" pos="0.08 0 0.128" size="0.001" zaxis="0.64278761 0.76604444 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_15" pos="0.08 0 0.128" size="0.001" zaxis="0.50000000 0.86602540 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_16" pos="0.08 0 0.128" size="0.001" zaxis="0.34202014 0.93969262 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_17" pos="0.08 0 0.128" size="0.001" zaxis="0.17364818 0.98480775 0" rgba="0 0 0 0" />
+      <site name="lidar_ray_18" pos="0.08 0 0.128" size="0.001" zaxis="0.00000000 1.00000000 0" rgba="0 0 0 0" />
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="motor_left" joint="wheel_left_joint" ctrlrange="-1 1" ctrllimited="true" gear="1" />
+    <motor name="motor_right" joint="wheel_right_joint" ctrlrange="-1 1" ctrllimited="true" gear="1" />
+  </actuator>
+  <sensor>
+    <rangefinder name="lidar_00" site="lidar_ray_00" />
+    <rangefinder name="lidar_01" site="lidar_ray_01" />
+    <rangefinder name="lidar_02" site="lidar_ray_02" />
+    <rangefinder name="lidar_03" site="lidar_ray_03" />
+    <rangefinder name="lidar_04" site="lidar_ray_04" />
+    <rangefinder name="lidar_05" site="lidar_ray_05" />
+    <rangefinder name="lidar_06" site="lidar_ray_06" />
+    <rangefinder name="lidar_07" site="lidar_ray_07" />
+    <rangefinder name="lidar_08" site="lidar_ray_08" />
+    <rangefinder name="lidar_09" site="lidar_ray_09" />
+    <rangefinder name="lidar_10" site="lidar_ray_10" />
+    <rangefinder name="lidar_11" site="lidar_ray_11" />
+    <rangefinder name="lidar_12" site="lidar_ray_12" />
+    <rangefinder name="lidar_13" site="lidar_ray_13" />
+    <rangefinder name="lidar_14" site="lidar_ray_14" />
+    <rangefinder name="lidar_15" site="lidar_ray_15" />
+    <rangefinder name="lidar_16" site="lidar_ray_16" />
+    <rangefinder name="lidar_17" site="lidar_ray_17" />
+    <rangefinder name="lidar_18" site="lidar_ray_18" />
+  </sensor>
+</mujocoinclude>

@@ -1,0 +1,595 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujocoinclude>
+  <worldbody>
+    <geom name="track_floor" type="plane" size="7 5 0.1" rgba="0.25 0.27 0.30 1" contype="1" conaffinity="1" condim="3" friction="1.0 0.005 0.0001" priority="1" />
+    <site name="track_finish" type="box" pos="0 -3 0.003" size="0.025 1 0.002" rgba="1 1 1 1" />
+    <site name="track_cp1" type="box" pos="5 0 0.003" size="1 0.025 0.002" rgba="1 0.75 0.1 1" />
+    <site name="track_cp2" type="box" pos="0 3 0.003" size="0.025 1 0.002" rgba="1 0.75 0.1 1" />
+    <site name="track_cp3" type="box" pos="-5 0 0.003" size="1 0.025 0.002" rgba="1 0.75 0.1 1" />
+    <site name="track_spawn" type="sphere" pos="0 -3 0.012" size="0.01" rgba="0 0 0 0" />
+    <geom name="track_outer_000" type="box" pos="2.0883295 -4.0480845 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.021816616" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_001" type="box" pos="2.2648204 -4.0403788 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.065449847" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_002" type="box" pos="2.4408072 -4.0249819 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.10908308" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_003" type="box" pos="2.6159549 -4.0019233 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.15271631" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_004" type="box" pos="2.7899301 -3.9712468 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.19634954" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_005" type="box" pos="2.9624016 -3.9330108 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.23998277" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_006" type="box" pos="3.1330411 -3.887288 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.283616" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_007" type="box" pos="3.3015239 -3.8341656 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.32724923" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_008" type="box" pos="3.4675291 -3.7737447 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.37088247" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_009" type="box" pos="3.6307407 -3.7061402 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.4145157" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_010" type="box" pos="3.7908482 -3.6314809 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.45814893" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_011" type="box" pos="3.9475467 -3.5499088 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.50178216" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_012" type="box" pos="4.1005379 -3.4615793 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.54541539" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_013" type="box" pos="4.2495306 -3.3666605 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.58904862" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_014" type="box" pos="4.3942412 -3.265333 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.63268185" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_015" type="box" pos="4.5343943 -3.1577898 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.67631509" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_016" type="box" pos="4.6697229 -3.0442356 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.71994832" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_017" type="box" pos="4.7999696 -2.9248864 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.76358155" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_018" type="box" pos="4.9248864 -2.7999696 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.80721478" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_019" type="box" pos="5.0442356 -2.6697229 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.85084801" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_020" type="box" pos="5.1577898 -2.5343943 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.89448124" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_021" type="box" pos="5.265333 -2.3942412 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.93811447" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_022" type="box" pos="5.3666605 -2.2495306 0.125" size="0.09025954 0.05 0.125" euler="0 0 0.9817477" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_023" type="box" pos="5.4615793 -2.1005379 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.0253809" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_024" type="box" pos="5.5499088 -1.9475467 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.0690142" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_025" type="box" pos="5.6314809 -1.7908482 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.1126474" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_026" type="box" pos="5.7061402 -1.6307407 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.1562806" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_027" type="box" pos="5.7737447 -1.4675291 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.1999139" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_028" type="box" pos="5.8341656 -1.3015239 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.2435471" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_029" type="box" pos="5.887288 -1.1330411 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.2871803" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_030" type="box" pos="5.9330108 -0.96240161 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.3308136" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_031" type="box" pos="5.9712468 -0.7899301 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.3744468" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_032" type="box" pos="6.0019233 -0.61595491 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.41808" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_033" type="box" pos="6.0249819 -0.44080721 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.4617132" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_034" type="box" pos="6.0403788 -0.26482042 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.5053465" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_035" type="box" pos="6.0480845 -0.088329519 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.5489797" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_036" type="box" pos="6.0480845 0.088329519 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.5926129" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_037" type="box" pos="6.0403788 0.26482042 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.6362462" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_038" type="box" pos="6.0249819 0.44080721 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.6798794" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_039" type="box" pos="6.0019233 0.61595491 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.7235126" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_040" type="box" pos="5.9712468 0.7899301 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.7671459" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_041" type="box" pos="5.9330108 0.96240161 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.8107791" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_042" type="box" pos="5.887288 1.1330411 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.8544123" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_043" type="box" pos="5.8341656 1.3015239 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.8980456" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_044" type="box" pos="5.7737447 1.4675291 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.9416788" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_045" type="box" pos="5.7061402 1.6307407 0.125" size="0.09025954 0.05 0.125" euler="0 0 1.985312" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_046" type="box" pos="5.6314809 1.7908482 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.0289453" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_047" type="box" pos="5.5499088 1.9475467 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.0725785" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_048" type="box" pos="5.4615793 2.1005379 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.1162117" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_049" type="box" pos="5.3666605 2.2495306 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.1598449" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_050" type="box" pos="5.265333 2.3942412 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.2034782" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_051" type="box" pos="5.1577898 2.5343943 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.2471114" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_052" type="box" pos="5.0442356 2.6697229 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.2907446" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_053" type="box" pos="4.9248864 2.7999696 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.3343779" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_054" type="box" pos="4.7999696 2.9248864 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.3780111" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_055" type="box" pos="4.6697229 3.0442356 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.4216443" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_056" type="box" pos="4.5343943 3.1577898 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.4652776" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_057" type="box" pos="4.3942412 3.265333 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.5089108" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_058" type="box" pos="4.2495306 3.3666605 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.552544" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_059" type="box" pos="4.1005379 3.4615793 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.5961773" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_060" type="box" pos="3.9475467 3.5499088 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.6398105" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_061" type="box" pos="3.7908482 3.6314809 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.6834437" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_062" type="box" pos="3.6307407 3.7061402 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.727077" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_063" type="box" pos="3.4675291 3.7737447 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.7707102" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_064" type="box" pos="3.3015239 3.8341656 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.8143434" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_065" type="box" pos="3.1330411 3.887288 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.8579767" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_066" type="box" pos="2.9624016 3.9330108 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.9016099" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_067" type="box" pos="2.7899301 3.9712468 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.9452431" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_068" type="box" pos="2.6159549 4.0019233 0.125" size="0.09025954 0.05 0.125" euler="0 0 2.9888763" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_069" type="box" pos="2.4408072 4.0249819 0.125" size="0.09025954 0.05 0.125" euler="0 0 3.0325096" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_070" type="box" pos="2.2648204 4.0403788 0.125" size="0.09025954 0.05 0.125" euler="0 0 3.0761428" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_071" type="box" pos="2.0883295 4.0480845 0.125" size="0.09025954 0.05 0.125" euler="0 0 3.119776" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_072" type="box" pos="3.3306691e-16 4.05 0.125" size="2.003 0.05 0.125" euler="0 0 3.1415927" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_073" type="box" pos="-2.0883295 4.0480845 0.125" size="0.09025954 0.05 0.125" euler="0 0 -3.119776" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_074" type="box" pos="-2.2648204 4.0403788 0.125" size="0.09025954 0.05 0.125" euler="0 0 -3.0761428" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_075" type="box" pos="-2.4408072 4.0249819 0.125" size="0.09025954 0.05 0.125" euler="0 0 -3.0325096" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_076" type="box" pos="-2.6159549 4.0019233 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.9888763" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_077" type="box" pos="-2.7899301 3.9712468 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.9452431" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_078" type="box" pos="-2.9624016 3.9330108 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.9016099" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_079" type="box" pos="-3.1330411 3.887288 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.8579767" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_080" type="box" pos="-3.3015239 3.8341656 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.8143434" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_081" type="box" pos="-3.4675291 3.7737447 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.7707102" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_082" type="box" pos="-3.6307407 3.7061402 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.727077" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_083" type="box" pos="-3.7908482 3.6314809 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.6834437" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_084" type="box" pos="-3.9475467 3.5499088 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.6398105" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_085" type="box" pos="-4.1005379 3.4615793 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.5961773" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_086" type="box" pos="-4.2495306 3.3666605 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.552544" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_087" type="box" pos="-4.3942412 3.265333 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.5089108" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_088" type="box" pos="-4.5343943 3.1577898 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.4652776" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_089" type="box" pos="-4.6697229 3.0442356 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.4216443" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_090" type="box" pos="-4.7999696 2.9248864 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.3780111" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_091" type="box" pos="-4.9248864 2.7999696 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.3343779" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_092" type="box" pos="-5.0442356 2.6697229 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.2907446" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_093" type="box" pos="-5.1577898 2.5343943 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.2471114" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_094" type="box" pos="-5.265333 2.3942412 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.2034782" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_095" type="box" pos="-5.3666605 2.2495306 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.1598449" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_096" type="box" pos="-5.4615793 2.1005379 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.1162117" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_097" type="box" pos="-5.5499088 1.9475467 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.0725785" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_098" type="box" pos="-5.6314809 1.7908482 0.125" size="0.09025954 0.05 0.125" euler="0 0 -2.0289453" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_099" type="box" pos="-5.7061402 1.6307407 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.985312" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_100" type="box" pos="-5.7737447 1.4675291 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.9416788" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_101" type="box" pos="-5.8341656 1.3015239 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.8980456" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_102" type="box" pos="-5.887288 1.1330411 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.8544123" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_103" type="box" pos="-5.9330108 0.96240161 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.8107791" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_104" type="box" pos="-5.9712468 0.7899301 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.7671459" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_105" type="box" pos="-6.0019233 0.61595491 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.7235126" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_106" type="box" pos="-6.0249819 0.44080721 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.6798794" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_107" type="box" pos="-6.0403788 0.26482042 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.6362462" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_108" type="box" pos="-6.0480845 0.088329519 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.5926129" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_109" type="box" pos="-6.0480845 -0.088329519 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.5489797" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_110" type="box" pos="-6.0403788 -0.26482042 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.5053465" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_111" type="box" pos="-6.0249819 -0.44080721 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.4617132" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_112" type="box" pos="-6.0019233 -0.61595491 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.41808" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_113" type="box" pos="-5.9712468 -0.7899301 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.3744468" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_114" type="box" pos="-5.9330108 -0.96240161 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.3308136" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_115" type="box" pos="-5.887288 -1.1330411 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.2871803" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_116" type="box" pos="-5.8341656 -1.3015239 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.2435471" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_117" type="box" pos="-5.7737447 -1.4675291 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.1999139" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_118" type="box" pos="-5.7061402 -1.6307407 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.1562806" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_119" type="box" pos="-5.6314809 -1.7908482 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.1126474" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_120" type="box" pos="-5.5499088 -1.9475467 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.0690142" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_121" type="box" pos="-5.4615793 -2.1005379 0.125" size="0.09025954 0.05 0.125" euler="0 0 -1.0253809" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_122" type="box" pos="-5.3666605 -2.2495306 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.9817477" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_123" type="box" pos="-5.265333 -2.3942412 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.93811447" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_124" type="box" pos="-5.1577898 -2.5343943 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.89448124" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_125" type="box" pos="-5.0442356 -2.6697229 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.85084801" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_126" type="box" pos="-4.9248864 -2.7999696 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.80721478" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_127" type="box" pos="-4.7999696 -2.9248864 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.76358155" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_128" type="box" pos="-4.6697229 -3.0442356 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.71994832" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_129" type="box" pos="-4.5343943 -3.1577898 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.67631509" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_130" type="box" pos="-4.3942412 -3.265333 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.63268185" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_131" type="box" pos="-4.2495306 -3.3666605 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.58904862" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_132" type="box" pos="-4.1005379 -3.4615793 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.54541539" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_133" type="box" pos="-3.9475467 -3.5499088 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.50178216" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_134" type="box" pos="-3.7908482 -3.6314809 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.45814893" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_135" type="box" pos="-3.6307407 -3.7061402 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.4145157" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_136" type="box" pos="-3.4675291 -3.7737447 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.37088247" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_137" type="box" pos="-3.3015239 -3.8341656 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.32724923" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_138" type="box" pos="-3.1330411 -3.887288 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.283616" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_139" type="box" pos="-2.9624016 -3.9330108 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.23998277" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_140" type="box" pos="-2.7899301 -3.9712468 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.19634954" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_141" type="box" pos="-2.6159549 -4.0019233 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.15271631" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_142" type="box" pos="-2.4408072 -4.0249819 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.10908308" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_143" type="box" pos="-2.2648204 -4.0403788 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.065449847" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_144" type="box" pos="-2.0883295 -4.0480845 0.125" size="0.09025954 0.05 0.125" euler="0 0 -0.021816616" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_outer_145" type="box" pos="-2.220446e-16 -4.05 0.125" size="2.003 0.05 0.125" euler="0 0 0" rgba="0.08 0.32 0.85 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_000" type="box" pos="2.0425286 -1.9490601 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.021816616" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_001" type="box" pos="2.127505 -1.94535 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.065449847" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_002" type="box" pos="2.2122386 -1.9379367 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.10908308" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_003" type="box" pos="2.2965682 -1.9268345 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.15271631" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_004" type="box" pos="2.3803333 -1.9120645 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.19634954" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_005" type="box" pos="2.4633744 -1.8936547 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.23998277" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_006" type="box" pos="2.5455334 -1.8716403 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.283616" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_007" type="box" pos="2.626654 -1.8460631 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.32724923" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_008" type="box" pos="2.7065817 -1.8169718 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.37088247" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_009" type="box" pos="2.7851644 -1.7844217 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.4145157" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_010" type="box" pos="2.8622524 -1.748475 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.45814893" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_011" type="box" pos="2.9376992 -1.7091999 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.50178216" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_012" type="box" pos="3.0113609 -1.6666713 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.54541539" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_013" type="box" pos="3.0830975 -1.62097 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.58904862" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_014" type="box" pos="3.1527724 -1.5721832 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.63268185" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_015" type="box" pos="3.2202529 -1.5204036 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.67631509" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_016" type="box" pos="3.2854105 -1.4657298 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.71994832" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_017" type="box" pos="3.3481213 -1.4082659 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.76358155" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_018" type="box" pos="3.4082659 -1.3481213 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.80721478" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_019" type="box" pos="3.4657298 -1.2854105 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.85084801" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_020" type="box" pos="3.5204036 -1.2202529 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.89448124" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_021" type="box" pos="3.5721832 -1.1527724 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.93811447" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_022" type="box" pos="3.62097 -1.0830975 0.125" size="0.04662977 0.05 0.125" euler="0 0 0.9817477" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_023" type="box" pos="3.6666713 -1.0113609 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.0253809" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_024" type="box" pos="3.7091999 -0.93769917 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.0690142" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_025" type="box" pos="3.748475 -0.86225244 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.1126474" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_026" type="box" pos="3.7844217 -0.78516436 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.1562806" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_027" type="box" pos="3.8169718 -0.70658167 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.1999139" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_028" type="box" pos="3.8460631 -0.62665397 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.2435471" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_029" type="box" pos="3.8716403 -0.54553339 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.2871803" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_030" type="box" pos="3.8936547 -0.46337436 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.3308136" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_031" type="box" pos="3.9120645 -0.38033328 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.3744468" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_032" type="box" pos="3.9268345 -0.2965682 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.41808" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_033" type="box" pos="3.9379367 -0.21223859 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.4617132" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_034" type="box" pos="3.94535 -0.12750497 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.5053465" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_035" type="box" pos="3.9490601 -0.042528643 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.5489797" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_036" type="box" pos="3.9490601 0.042528643 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.5926129" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_037" type="box" pos="3.94535 0.12750497 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.6362462" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_038" type="box" pos="3.9379367 0.21223859 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.6798794" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_039" type="box" pos="3.9268345 0.2965682 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.7235126" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_040" type="box" pos="3.9120645 0.38033328 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.7671459" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_041" type="box" pos="3.8936547 0.46337436 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.8107791" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_042" type="box" pos="3.8716403 0.54553339 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.8544123" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_043" type="box" pos="3.8460631 0.62665397 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.8980456" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_044" type="box" pos="3.8169718 0.70658167 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.9416788" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_045" type="box" pos="3.7844217 0.78516436 0.125" size="0.04662977 0.05 0.125" euler="0 0 1.985312" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_046" type="box" pos="3.748475 0.86225244 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.0289453" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_047" type="box" pos="3.7091999 0.93769917 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.0725785" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_048" type="box" pos="3.6666713 1.0113609 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.1162117" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_049" type="box" pos="3.62097 1.0830975 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.1598449" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_050" type="box" pos="3.5721832 1.1527724 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.2034782" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_051" type="box" pos="3.5204036 1.2202529 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.2471114" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_052" type="box" pos="3.4657298 1.2854105 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.2907446" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_053" type="box" pos="3.4082659 1.3481213 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.3343779" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_054" type="box" pos="3.3481213 1.4082659 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.3780111" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_055" type="box" pos="3.2854105 1.4657298 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.4216443" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_056" type="box" pos="3.2202529 1.5204036 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.4652776" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_057" type="box" pos="3.1527724 1.5721832 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.5089108" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_058" type="box" pos="3.0830975 1.62097 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.552544" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_059" type="box" pos="3.0113609 1.6666713 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.5961773" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_060" type="box" pos="2.9376992 1.7091999 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.6398105" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_061" type="box" pos="2.8622524 1.748475 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.6834437" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_062" type="box" pos="2.7851644 1.7844217 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.727077" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_063" type="box" pos="2.7065817 1.8169718 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.7707102" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_064" type="box" pos="2.626654 1.8460631 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.8143434" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_065" type="box" pos="2.5455334 1.8716403 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.8579767" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_066" type="box" pos="2.4633744 1.8936547 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.9016099" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_067" type="box" pos="2.3803333 1.9120645 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.9452431" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_068" type="box" pos="2.2965682 1.9268345 0.125" size="0.04662977 0.05 0.125" euler="0 0 2.9888763" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_069" type="box" pos="2.2122386 1.9379367 0.125" size="0.04662977 0.05 0.125" euler="0 0 3.0325096" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_070" type="box" pos="2.127505 1.94535 0.125" size="0.04662977 0.05 0.125" euler="0 0 3.0761428" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_071" type="box" pos="2.0425286 1.9490601 0.125" size="0.04662977 0.05 0.125" euler="0 0 3.119776" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_072" type="box" pos="1.110223e-16 1.95 0.125" size="2.003 0.05 0.125" euler="0 0 3.1415927" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_073" type="box" pos="-2.0425286 1.9490601 0.125" size="0.04662977 0.05 0.125" euler="0 0 -3.119776" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_074" type="box" pos="-2.127505 1.94535 0.125" size="0.04662977 0.05 0.125" euler="0 0 -3.0761428" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_075" type="box" pos="-2.2122386 1.9379367 0.125" size="0.04662977 0.05 0.125" euler="0 0 -3.0325096" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_076" type="box" pos="-2.2965682 1.9268345 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.9888763" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_077" type="box" pos="-2.3803333 1.9120645 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.9452431" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_078" type="box" pos="-2.4633744 1.8936547 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.9016099" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_079" type="box" pos="-2.5455334 1.8716403 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.8579767" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_080" type="box" pos="-2.626654 1.8460631 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.8143434" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_081" type="box" pos="-2.7065817 1.8169718 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.7707102" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_082" type="box" pos="-2.7851644 1.7844217 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.727077" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_083" type="box" pos="-2.8622524 1.748475 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.6834437" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_084" type="box" pos="-2.9376992 1.7091999 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.6398105" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_085" type="box" pos="-3.0113609 1.6666713 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.5961773" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_086" type="box" pos="-3.0830975 1.62097 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.552544" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_087" type="box" pos="-3.1527724 1.5721832 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.5089108" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_088" type="box" pos="-3.2202529 1.5204036 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.4652776" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_089" type="box" pos="-3.2854105 1.4657298 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.4216443" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_090" type="box" pos="-3.3481213 1.4082659 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.3780111" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_091" type="box" pos="-3.4082659 1.3481213 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.3343779" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_092" type="box" pos="-3.4657298 1.2854105 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.2907446" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_093" type="box" pos="-3.5204036 1.2202529 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.2471114" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_094" type="box" pos="-3.5721832 1.1527724 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.2034782" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_095" type="box" pos="-3.62097 1.0830975 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.1598449" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_096" type="box" pos="-3.6666713 1.0113609 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.1162117" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_097" type="box" pos="-3.7091999 0.93769917 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.0725785" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_098" type="box" pos="-3.748475 0.86225244 0.125" size="0.04662977 0.05 0.125" euler="0 0 -2.0289453" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_099" type="box" pos="-3.7844217 0.78516436 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.985312" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_100" type="box" pos="-3.8169718 0.70658167 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.9416788" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_101" type="box" pos="-3.8460631 0.62665397 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.8980456" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_102" type="box" pos="-3.8716403 0.54553339 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.8544123" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_103" type="box" pos="-3.8936547 0.46337436 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.8107791" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_104" type="box" pos="-3.9120645 0.38033328 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.7671459" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_105" type="box" pos="-3.9268345 0.2965682 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.7235126" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_106" type="box" pos="-3.9379367 0.21223859 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.6798794" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_107" type="box" pos="-3.94535 0.12750497 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.6362462" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_108" type="box" pos="-3.9490601 0.042528643 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.5926129" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_109" type="box" pos="-3.9490601 -0.042528643 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.5489797" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_110" type="box" pos="-3.94535 -0.12750497 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.5053465" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_111" type="box" pos="-3.9379367 -0.21223859 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.4617132" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_112" type="box" pos="-3.9268345 -0.2965682 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.41808" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_113" type="box" pos="-3.9120645 -0.38033328 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.3744468" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_114" type="box" pos="-3.8936547 -0.46337436 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.3308136" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_115" type="box" pos="-3.8716403 -0.54553339 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.2871803" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_116" type="box" pos="-3.8460631 -0.62665397 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.2435471" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_117" type="box" pos="-3.8169718 -0.70658167 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.1999139" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_118" type="box" pos="-3.7844217 -0.78516436 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.1562806" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_119" type="box" pos="-3.748475 -0.86225244 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.1126474" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_120" type="box" pos="-3.7091999 -0.93769917 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.0690142" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_121" type="box" pos="-3.6666713 -1.0113609 0.125" size="0.04662977 0.05 0.125" euler="0 0 -1.0253809" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_122" type="box" pos="-3.62097 -1.0830975 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.9817477" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_123" type="box" pos="-3.5721832 -1.1527724 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.93811447" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_124" type="box" pos="-3.5204036 -1.2202529 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.89448124" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_125" type="box" pos="-3.4657298 -1.2854105 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.85084801" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_126" type="box" pos="-3.4082659 -1.3481213 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.80721478" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_127" type="box" pos="-3.3481213 -1.4082659 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.76358155" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_128" type="box" pos="-3.2854105 -1.4657298 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.71994832" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_129" type="box" pos="-3.2202529 -1.5204036 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.67631509" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_130" type="box" pos="-3.1527724 -1.5721832 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.63268185" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_131" type="box" pos="-3.0830975 -1.62097 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.58904862" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_132" type="box" pos="-3.0113609 -1.6666713 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.54541539" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_133" type="box" pos="-2.9376992 -1.7091999 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.50178216" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_134" type="box" pos="-2.8622524 -1.748475 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.45814893" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_135" type="box" pos="-2.7851644 -1.7844217 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.4145157" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_136" type="box" pos="-2.7065817 -1.8169718 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.37088247" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_137" type="box" pos="-2.626654 -1.8460631 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.32724923" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_138" type="box" pos="-2.5455334 -1.8716403 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.283616" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_139" type="box" pos="-2.4633744 -1.8936547 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.23998277" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_140" type="box" pos="-2.3803333 -1.9120645 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.19634954" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_141" type="box" pos="-2.2965682 -1.9268345 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.15271631" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_142" type="box" pos="-2.2122386 -1.9379367 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.10908308" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_143" type="box" pos="-2.127505 -1.94535 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.065449847" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_144" type="box" pos="-2.0425286 -1.9490601 0.125" size="0.04662977 0.05 0.125" euler="0 0 -0.021816616" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <geom name="track_infield_145" type="box" pos="-2.220446e-16 -1.95 0.125" size="2.003 0.05 0.125" euler="0 0 0" rgba="0.30 0.47 0.34 1" contype="1" conaffinity="1" />
+    <site name="track_edge_outer_000" type="box" pos="2.0763339 -3.4983344 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.021816616" rgba="1 1 1 1" />
+    <site name="track_edge_outer_001" type="box" pos="2.2288565 -3.4916751 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.065449847" rgba="1 1 1 1" />
+    <site name="track_edge_outer_002" type="box" pos="2.3809434 -3.4783692 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.10908308" rgba="1 1 1 1" />
+    <site name="track_edge_outer_003" type="box" pos="2.5323051 -3.4584421 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.15271631" rgba="1 1 1 1" />
+    <site name="track_edge_outer_004" type="box" pos="2.6826536 -3.4319316 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.19634954" rgba="1 1 1 1" />
+    <site name="track_edge_outer_005" type="box" pos="2.8317027 -3.3988882 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.23998277" rgba="1 1 1 1" />
+    <site name="track_edge_outer_006" type="box" pos="2.9791685 -3.3593749 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.283616" rgba="1 1 1 1" />
+    <site name="track_edge_outer_007" type="box" pos="3.1247704 -3.3134668 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.32724923" rgba="1 1 1 1" />
+    <site name="track_edge_outer_008" type="box" pos="3.2682313 -3.2612513 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.37088247" rgba="1 1 1 1" />
+    <site name="track_edge_outer_009" type="box" pos="3.409278 -3.2028278 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.4145157" rgba="1 1 1 1" />
+    <site name="track_edge_outer_010" type="box" pos="3.547642 -3.1383076 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.45814893" rgba="1 1 1 1" />
+    <site name="track_edge_outer_011" type="box" pos="3.6830601 -3.0678134 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.50178216" rgba="1 1 1 1" />
+    <site name="track_edge_outer_012" type="box" pos="3.8152743 -2.9914795 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.54541539" rgba="1 1 1 1" />
+    <site name="track_edge_outer_013" type="box" pos="3.9440331 -2.9094511 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.58904862" rgba="1 1 1 1" />
+    <site name="track_edge_outer_014" type="box" pos="4.0690913 -2.8218844 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.63268185" rgba="1 1 1 1" />
+    <site name="track_edge_outer_015" type="box" pos="4.1902108 -2.7289461 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.67631509" rgba="1 1 1 1" />
+    <site name="track_edge_outer_016" type="box" pos="4.3071612 -2.6308131 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.71994832" rgba="1 1 1 1" />
+    <site name="track_edge_outer_017" type="box" pos="4.4197197 -2.5276722 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.76358155" rgba="1 1 1 1" />
+    <site name="track_edge_outer_018" type="box" pos="4.5276722 -2.4197197 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.80721478" rgba="1 1 1 1" />
+    <site name="track_edge_outer_019" type="box" pos="4.6308131 -2.3071612 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.85084801" rgba="1 1 1 1" />
+    <site name="track_edge_outer_020" type="box" pos="4.7289461 -2.1902108 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.89448124" rgba="1 1 1 1" />
+    <site name="track_edge_outer_021" type="box" pos="4.8218844 -2.0690913 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.93811447" rgba="1 1 1 1" />
+    <site name="track_edge_outer_022" type="box" pos="4.9094511 -1.9440331 0.006" size="0.079352098 0.025 0.001" euler="0 0 0.9817477" rgba="1 1 1 1" />
+    <site name="track_edge_outer_023" type="box" pos="4.9914795 -1.8152743 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.0253809" rgba="1 1 1 1" />
+    <site name="track_edge_outer_024" type="box" pos="5.0678134 -1.6830601 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.0690142" rgba="1 1 1 1" />
+    <site name="track_edge_outer_025" type="box" pos="5.1383076 -1.547642 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.1126474" rgba="1 1 1 1" />
+    <site name="track_edge_outer_026" type="box" pos="5.2028278 -1.409278 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.1562806" rgba="1 1 1 1" />
+    <site name="track_edge_outer_027" type="box" pos="5.2612513 -1.2682313 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.1999139" rgba="1 1 1 1" />
+    <site name="track_edge_outer_028" type="box" pos="5.3134668 -1.1247704 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.2435471" rgba="1 1 1 1" />
+    <site name="track_edge_outer_029" type="box" pos="5.3593749 -0.97916848 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.2871803" rgba="1 1 1 1" />
+    <site name="track_edge_outer_030" type="box" pos="5.3988882 -0.83170265 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.3308136" rgba="1 1 1 1" />
+    <site name="track_edge_outer_031" type="box" pos="5.4319316 -0.68265364 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.3744468" rgba="1 1 1 1" />
+    <site name="track_edge_outer_032" type="box" pos="5.4584421 -0.53230515 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.41808" rgba="1 1 1 1" />
+    <site name="track_edge_outer_033" type="box" pos="5.4783692 -0.38094339 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.4617132" rgba="1 1 1 1" />
+    <site name="track_edge_outer_034" type="box" pos="5.4916751 -0.22885648 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.5053465" rgba="1 1 1 1" />
+    <site name="track_edge_outer_035" type="box" pos="5.4983344 -0.076333928 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.5489797" rgba="1 1 1 1" />
+    <site name="track_edge_outer_036" type="box" pos="5.4983344 0.076333928 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.5926129" rgba="1 1 1 1" />
+    <site name="track_edge_outer_037" type="box" pos="5.4916751 0.22885648 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.6362462" rgba="1 1 1 1" />
+    <site name="track_edge_outer_038" type="box" pos="5.4783692 0.38094339 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.6798794" rgba="1 1 1 1" />
+    <site name="track_edge_outer_039" type="box" pos="5.4584421 0.53230515 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.7235126" rgba="1 1 1 1" />
+    <site name="track_edge_outer_040" type="box" pos="5.4319316 0.68265364 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.7671459" rgba="1 1 1 1" />
+    <site name="track_edge_outer_041" type="box" pos="5.3988882 0.83170265 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.8107791" rgba="1 1 1 1" />
+    <site name="track_edge_outer_042" type="box" pos="5.3593749 0.97916848 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.8544123" rgba="1 1 1 1" />
+    <site name="track_edge_outer_043" type="box" pos="5.3134668 1.1247704 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.8980456" rgba="1 1 1 1" />
+    <site name="track_edge_outer_044" type="box" pos="5.2612513 1.2682313 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.9416788" rgba="1 1 1 1" />
+    <site name="track_edge_outer_045" type="box" pos="5.2028278 1.409278 0.006" size="0.079352098 0.025 0.001" euler="0 0 1.985312" rgba="1 1 1 1" />
+    <site name="track_edge_outer_046" type="box" pos="5.1383076 1.547642 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.0289453" rgba="1 1 1 1" />
+    <site name="track_edge_outer_047" type="box" pos="5.0678134 1.6830601 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.0725785" rgba="1 1 1 1" />
+    <site name="track_edge_outer_048" type="box" pos="4.9914795 1.8152743 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.1162117" rgba="1 1 1 1" />
+    <site name="track_edge_outer_049" type="box" pos="4.9094511 1.9440331 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.1598449" rgba="1 1 1 1" />
+    <site name="track_edge_outer_050" type="box" pos="4.8218844 2.0690913 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.2034782" rgba="1 1 1 1" />
+    <site name="track_edge_outer_051" type="box" pos="4.7289461 2.1902108 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.2471114" rgba="1 1 1 1" />
+    <site name="track_edge_outer_052" type="box" pos="4.6308131 2.3071612 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.2907446" rgba="1 1 1 1" />
+    <site name="track_edge_outer_053" type="box" pos="4.5276722 2.4197197 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.3343779" rgba="1 1 1 1" />
+    <site name="track_edge_outer_054" type="box" pos="4.4197197 2.5276722 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.3780111" rgba="1 1 1 1" />
+    <site name="track_edge_outer_055" type="box" pos="4.3071612 2.6308131 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.4216443" rgba="1 1 1 1" />
+    <site name="track_edge_outer_056" type="box" pos="4.1902108 2.7289461 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.4652776" rgba="1 1 1 1" />
+    <site name="track_edge_outer_057" type="box" pos="4.0690913 2.8218844 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.5089108" rgba="1 1 1 1" />
+    <site name="track_edge_outer_058" type="box" pos="3.9440331 2.9094511 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.552544" rgba="1 1 1 1" />
+    <site name="track_edge_outer_059" type="box" pos="3.8152743 2.9914795 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.5961773" rgba="1 1 1 1" />
+    <site name="track_edge_outer_060" type="box" pos="3.6830601 3.0678134 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.6398105" rgba="1 1 1 1" />
+    <site name="track_edge_outer_061" type="box" pos="3.547642 3.1383076 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.6834437" rgba="1 1 1 1" />
+    <site name="track_edge_outer_062" type="box" pos="3.409278 3.2028278 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.727077" rgba="1 1 1 1" />
+    <site name="track_edge_outer_063" type="box" pos="3.2682313 3.2612513 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.7707102" rgba="1 1 1 1" />
+    <site name="track_edge_outer_064" type="box" pos="3.1247704 3.3134668 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.8143434" rgba="1 1 1 1" />
+    <site name="track_edge_outer_065" type="box" pos="2.9791685 3.3593749 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.8579767" rgba="1 1 1 1" />
+    <site name="track_edge_outer_066" type="box" pos="2.8317027 3.3988882 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.9016099" rgba="1 1 1 1" />
+    <site name="track_edge_outer_067" type="box" pos="2.6826536 3.4319316 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.9452431" rgba="1 1 1 1" />
+    <site name="track_edge_outer_068" type="box" pos="2.5323051 3.4584421 0.006" size="0.079352098 0.025 0.001" euler="0 0 2.9888763" rgba="1 1 1 1" />
+    <site name="track_edge_outer_069" type="box" pos="2.3809434 3.4783692 0.006" size="0.079352098 0.025 0.001" euler="0 0 3.0325096" rgba="1 1 1 1" />
+    <site name="track_edge_outer_070" type="box" pos="2.2288565 3.4916751 0.006" size="0.079352098 0.025 0.001" euler="0 0 3.0761428" rgba="1 1 1 1" />
+    <site name="track_edge_outer_071" type="box" pos="2.0763339 3.4983344 0.006" size="0.079352098 0.025 0.001" euler="0 0 3.119776" rgba="1 1 1 1" />
+    <site name="track_edge_outer_072" type="box" pos="1.110223e-16 3.5 0.006" size="2.003 0.025 0.001" euler="0 0 3.1415927" rgba="1 1 1 1" />
+    <site name="track_edge_outer_073" type="box" pos="-2.0763339 3.4983344 0.006" size="0.079352098 0.025 0.001" euler="0 0 -3.119776" rgba="1 1 1 1" />
+    <site name="track_edge_outer_074" type="box" pos="-2.2288565 3.4916751 0.006" size="0.079352098 0.025 0.001" euler="0 0 -3.0761428" rgba="1 1 1 1" />
+    <site name="track_edge_outer_075" type="box" pos="-2.3809434 3.4783692 0.006" size="0.079352098 0.025 0.001" euler="0 0 -3.0325096" rgba="1 1 1 1" />
+    <site name="track_edge_outer_076" type="box" pos="-2.5323051 3.4584421 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.9888763" rgba="1 1 1 1" />
+    <site name="track_edge_outer_077" type="box" pos="-2.6826536 3.4319316 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.9452431" rgba="1 1 1 1" />
+    <site name="track_edge_outer_078" type="box" pos="-2.8317027 3.3988882 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.9016099" rgba="1 1 1 1" />
+    <site name="track_edge_outer_079" type="box" pos="-2.9791685 3.3593749 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.8579767" rgba="1 1 1 1" />
+    <site name="track_edge_outer_080" type="box" pos="-3.1247704 3.3134668 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.8143434" rgba="1 1 1 1" />
+    <site name="track_edge_outer_081" type="box" pos="-3.2682313 3.2612513 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.7707102" rgba="1 1 1 1" />
+    <site name="track_edge_outer_082" type="box" pos="-3.409278 3.2028278 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.727077" rgba="1 1 1 1" />
+    <site name="track_edge_outer_083" type="box" pos="-3.547642 3.1383076 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.6834437" rgba="1 1 1 1" />
+    <site name="track_edge_outer_084" type="box" pos="-3.6830601 3.0678134 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.6398105" rgba="1 1 1 1" />
+    <site name="track_edge_outer_085" type="box" pos="-3.8152743 2.9914795 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.5961773" rgba="1 1 1 1" />
+    <site name="track_edge_outer_086" type="box" pos="-3.9440331 2.9094511 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.552544" rgba="1 1 1 1" />
+    <site name="track_edge_outer_087" type="box" pos="-4.0690913 2.8218844 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.5089108" rgba="1 1 1 1" />
+    <site name="track_edge_outer_088" type="box" pos="-4.1902108 2.7289461 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.4652776" rgba="1 1 1 1" />
+    <site name="track_edge_outer_089" type="box" pos="-4.3071612 2.6308131 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.4216443" rgba="1 1 1 1" />
+    <site name="track_edge_outer_090" type="box" pos="-4.4197197 2.5276722 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.3780111" rgba="1 1 1 1" />
+    <site name="track_edge_outer_091" type="box" pos="-4.5276722 2.4197197 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.3343779" rgba="1 1 1 1" />
+    <site name="track_edge_outer_092" type="box" pos="-4.6308131 2.3071612 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.2907446" rgba="1 1 1 1" />
+    <site name="track_edge_outer_093" type="box" pos="-4.7289461 2.1902108 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.2471114" rgba="1 1 1 1" />
+    <site name="track_edge_outer_094" type="box" pos="-4.8218844 2.0690913 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.2034782" rgba="1 1 1 1" />
+    <site name="track_edge_outer_095" type="box" pos="-4.9094511 1.9440331 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.1598449" rgba="1 1 1 1" />
+    <site name="track_edge_outer_096" type="box" pos="-4.9914795 1.8152743 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.1162117" rgba="1 1 1 1" />
+    <site name="track_edge_outer_097" type="box" pos="-5.0678134 1.6830601 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.0725785" rgba="1 1 1 1" />
+    <site name="track_edge_outer_098" type="box" pos="-5.1383076 1.547642 0.006" size="0.079352098 0.025 0.001" euler="0 0 -2.0289453" rgba="1 1 1 1" />
+    <site name="track_edge_outer_099" type="box" pos="-5.2028278 1.409278 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.985312" rgba="1 1 1 1" />
+    <site name="track_edge_outer_100" type="box" pos="-5.2612513 1.2682313 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.9416788" rgba="1 1 1 1" />
+    <site name="track_edge_outer_101" type="box" pos="-5.3134668 1.1247704 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.8980456" rgba="1 1 1 1" />
+    <site name="track_edge_outer_102" type="box" pos="-5.3593749 0.97916848 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.8544123" rgba="1 1 1 1" />
+    <site name="track_edge_outer_103" type="box" pos="-5.3988882 0.83170265 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.8107791" rgba="1 1 1 1" />
+    <site name="track_edge_outer_104" type="box" pos="-5.4319316 0.68265364 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.7671459" rgba="1 1 1 1" />
+    <site name="track_edge_outer_105" type="box" pos="-5.4584421 0.53230515 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.7235126" rgba="1 1 1 1" />
+    <site name="track_edge_outer_106" type="box" pos="-5.4783692 0.38094339 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.6798794" rgba="1 1 1 1" />
+    <site name="track_edge_outer_107" type="box" pos="-5.4916751 0.22885648 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.6362462" rgba="1 1 1 1" />
+    <site name="track_edge_outer_108" type="box" pos="-5.4983344 0.076333928 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.5926129" rgba="1 1 1 1" />
+    <site name="track_edge_outer_109" type="box" pos="-5.4983344 -0.076333928 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.5489797" rgba="1 1 1 1" />
+    <site name="track_edge_outer_110" type="box" pos="-5.4916751 -0.22885648 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.5053465" rgba="1 1 1 1" />
+    <site name="track_edge_outer_111" type="box" pos="-5.4783692 -0.38094339 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.4617132" rgba="1 1 1 1" />
+    <site name="track_edge_outer_112" type="box" pos="-5.4584421 -0.53230515 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.41808" rgba="1 1 1 1" />
+    <site name="track_edge_outer_113" type="box" pos="-5.4319316 -0.68265364 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.3744468" rgba="1 1 1 1" />
+    <site name="track_edge_outer_114" type="box" pos="-5.3988882 -0.83170265 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.3308136" rgba="1 1 1 1" />
+    <site name="track_edge_outer_115" type="box" pos="-5.3593749 -0.97916848 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.2871803" rgba="1 1 1 1" />
+    <site name="track_edge_outer_116" type="box" pos="-5.3134668 -1.1247704 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.2435471" rgba="1 1 1 1" />
+    <site name="track_edge_outer_117" type="box" pos="-5.2612513 -1.2682313 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.1999139" rgba="1 1 1 1" />
+    <site name="track_edge_outer_118" type="box" pos="-5.2028278 -1.409278 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.1562806" rgba="1 1 1 1" />
+    <site name="track_edge_outer_119" type="box" pos="-5.1383076 -1.547642 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.1126474" rgba="1 1 1 1" />
+    <site name="track_edge_outer_120" type="box" pos="-5.0678134 -1.6830601 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.0690142" rgba="1 1 1 1" />
+    <site name="track_edge_outer_121" type="box" pos="-4.9914795 -1.8152743 0.006" size="0.079352098 0.025 0.001" euler="0 0 -1.0253809" rgba="1 1 1 1" />
+    <site name="track_edge_outer_122" type="box" pos="-4.9094511 -1.9440331 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.9817477" rgba="1 1 1 1" />
+    <site name="track_edge_outer_123" type="box" pos="-4.8218844 -2.0690913 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.93811447" rgba="1 1 1 1" />
+    <site name="track_edge_outer_124" type="box" pos="-4.7289461 -2.1902108 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.89448124" rgba="1 1 1 1" />
+    <site name="track_edge_outer_125" type="box" pos="-4.6308131 -2.3071612 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.85084801" rgba="1 1 1 1" />
+    <site name="track_edge_outer_126" type="box" pos="-4.5276722 -2.4197197 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.80721478" rgba="1 1 1 1" />
+    <site name="track_edge_outer_127" type="box" pos="-4.4197197 -2.5276722 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.76358155" rgba="1 1 1 1" />
+    <site name="track_edge_outer_128" type="box" pos="-4.3071612 -2.6308131 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.71994832" rgba="1 1 1 1" />
+    <site name="track_edge_outer_129" type="box" pos="-4.1902108 -2.7289461 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.67631509" rgba="1 1 1 1" />
+    <site name="track_edge_outer_130" type="box" pos="-4.0690913 -2.8218844 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.63268185" rgba="1 1 1 1" />
+    <site name="track_edge_outer_131" type="box" pos="-3.9440331 -2.9094511 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.58904862" rgba="1 1 1 1" />
+    <site name="track_edge_outer_132" type="box" pos="-3.8152743 -2.9914795 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.54541539" rgba="1 1 1 1" />
+    <site name="track_edge_outer_133" type="box" pos="-3.6830601 -3.0678134 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.50178216" rgba="1 1 1 1" />
+    <site name="track_edge_outer_134" type="box" pos="-3.547642 -3.1383076 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.45814893" rgba="1 1 1 1" />
+    <site name="track_edge_outer_135" type="box" pos="-3.409278 -3.2028278 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.4145157" rgba="1 1 1 1" />
+    <site name="track_edge_outer_136" type="box" pos="-3.2682313 -3.2612513 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.37088247" rgba="1 1 1 1" />
+    <site name="track_edge_outer_137" type="box" pos="-3.1247704 -3.3134668 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.32724923" rgba="1 1 1 1" />
+    <site name="track_edge_outer_138" type="box" pos="-2.9791685 -3.3593749 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.283616" rgba="1 1 1 1" />
+    <site name="track_edge_outer_139" type="box" pos="-2.8317027 -3.3988882 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.23998277" rgba="1 1 1 1" />
+    <site name="track_edge_outer_140" type="box" pos="-2.6826536 -3.4319316 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.19634954" rgba="1 1 1 1" />
+    <site name="track_edge_outer_141" type="box" pos="-2.5323051 -3.4584421 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.15271631" rgba="1 1 1 1" />
+    <site name="track_edge_outer_142" type="box" pos="-2.3809434 -3.4783692 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.10908308" rgba="1 1 1 1" />
+    <site name="track_edge_outer_143" type="box" pos="-2.2288565 -3.4916751 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.065449847" rgba="1 1 1 1" />
+    <site name="track_edge_outer_144" type="box" pos="-2.0763339 -3.4983344 0.006" size="0.079352098 0.025 0.001" euler="0 0 -0.021816616" rgba="1 1 1 1" />
+    <site name="track_edge_outer_145" type="box" pos="-2.220446e-16 -3.5 0.006" size="2.003 0.025 0.001" euler="0 0 0" rgba="1 1 1 1" />
+    <site name="track_edge_inner_000" type="box" pos="2.0545242 -2.4988103 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.021816616" rgba="1 1 1 1" />
+    <site name="track_edge_inner_001" type="box" pos="2.1634689 -2.4940536 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.065449847" rgba="1 1 1 1" />
+    <site name="track_edge_inner_002" type="box" pos="2.2721024 -2.4845494 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.10908308" rgba="1 1 1 1" />
+    <site name="track_edge_inner_003" type="box" pos="2.380218 -2.4703158 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.15271631" rgba="1 1 1 1" />
+    <site name="track_edge_inner_004" type="box" pos="2.4876097 -2.4513797 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.19634954" rgba="1 1 1 1" />
+    <site name="track_edge_inner_005" type="box" pos="2.5940733 -2.4277773 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.23998277" rgba="1 1 1 1" />
+    <site name="track_edge_inner_006" type="box" pos="2.6994061 -2.3995535 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.283616" rgba="1 1 1 1" />
+    <site name="track_edge_inner_007" type="box" pos="2.8034074 -2.366762 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.32724923" rgba="1 1 1 1" />
+    <site name="track_edge_inner_008" type="box" pos="2.9058795 -2.3294652 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.37088247" rgba="1 1 1 1" />
+    <site name="track_edge_inner_009" type="box" pos="3.0066271 -2.2877341 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.4145157" rgba="1 1 1 1" />
+    <site name="track_edge_inner_010" type="box" pos="3.1054586 -2.2416483 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.45814893" rgba="1 1 1 1" />
+    <site name="track_edge_inner_011" type="box" pos="3.2021858 -2.1912953 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.50178216" rgba="1 1 1 1" />
+    <site name="track_edge_inner_012" type="box" pos="3.2966245 -2.1367711 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.54541539" rgba="1 1 1 1" />
+    <site name="track_edge_inner_013" type="box" pos="3.3885951 -2.0781794 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.58904862" rgba="1 1 1 1" />
+    <site name="track_edge_inner_014" type="box" pos="3.4779223 -2.0156317 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.63268185" rgba="1 1 1 1" />
+    <site name="track_edge_inner_015" type="box" pos="3.5644363 -1.9492472 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.67631509" rgba="1 1 1 1" />
+    <site name="track_edge_inner_016" type="box" pos="3.6479723 -1.8791522 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.71994832" rgba="1 1 1 1" />
+    <site name="track_edge_inner_017" type="box" pos="3.7283712 -1.8054801 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.76358155" rgba="1 1 1 1" />
+    <site name="track_edge_inner_018" type="box" pos="3.8054801 -1.7283712 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.80721478" rgba="1 1 1 1" />
+    <site name="track_edge_inner_019" type="box" pos="3.8791522 -1.6479723 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.85084801" rgba="1 1 1 1" />
+    <site name="track_edge_inner_020" type="box" pos="3.9492472 -1.5644363 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.89448124" rgba="1 1 1 1" />
+    <site name="track_edge_inner_021" type="box" pos="4.0156317 -1.4779223 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.93811447" rgba="1 1 1 1" />
+    <site name="track_edge_inner_022" type="box" pos="4.0781794 -1.3885951 0.006" size="0.057537213 0.025 0.001" euler="0 0 0.9817477" rgba="1 1 1 1" />
+    <site name="track_edge_inner_023" type="box" pos="4.1367711 -1.2966245 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.0253809" rgba="1 1 1 1" />
+    <site name="track_edge_inner_024" type="box" pos="4.1912953 -1.2021858 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.0690142" rgba="1 1 1 1" />
+    <site name="track_edge_inner_025" type="box" pos="4.2416483 -1.1054586 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.1126474" rgba="1 1 1 1" />
+    <site name="track_edge_inner_026" type="box" pos="4.2877341 -1.0066271 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.1562806" rgba="1 1 1 1" />
+    <site name="track_edge_inner_027" type="box" pos="4.3294652 -0.90587947 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.1999139" rgba="1 1 1 1" />
+    <site name="track_edge_inner_028" type="box" pos="4.366762 -0.80340743 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.2435471" rgba="1 1 1 1" />
+    <site name="track_edge_inner_029" type="box" pos="4.3995535 -0.69940606 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.2871803" rgba="1 1 1 1" />
+    <site name="track_edge_inner_030" type="box" pos="4.4277773 -0.59407332 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.3308136" rgba="1 1 1 1" />
+    <site name="track_edge_inner_031" type="box" pos="4.4513797 -0.48760974 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.3744468" rgba="1 1 1 1" />
+    <site name="track_edge_inner_032" type="box" pos="4.4703158 -0.38021796 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.41808" rgba="1 1 1 1" />
+    <site name="track_edge_inner_033" type="box" pos="4.4845494 -0.27210242 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.4617132" rgba="1 1 1 1" />
+    <site name="track_edge_inner_034" type="box" pos="4.4940536 -0.16346891 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.5053465" rgba="1 1 1 1" />
+    <site name="track_edge_inner_035" type="box" pos="4.4988103 -0.054524234 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.5489797" rgba="1 1 1 1" />
+    <site name="track_edge_inner_036" type="box" pos="4.4988103 0.054524234 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.5926129" rgba="1 1 1 1" />
+    <site name="track_edge_inner_037" type="box" pos="4.4940536 0.16346891 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.6362462" rgba="1 1 1 1" />
+    <site name="track_edge_inner_038" type="box" pos="4.4845494 0.27210242 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.6798794" rgba="1 1 1 1" />
+    <site name="track_edge_inner_039" type="box" pos="4.4703158 0.38021796 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.7235126" rgba="1 1 1 1" />
+    <site name="track_edge_inner_040" type="box" pos="4.4513797 0.48760974 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.7671459" rgba="1 1 1 1" />
+    <site name="track_edge_inner_041" type="box" pos="4.4277773 0.59407332 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.8107791" rgba="1 1 1 1" />
+    <site name="track_edge_inner_042" type="box" pos="4.3995535 0.69940606 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.8544123" rgba="1 1 1 1" />
+    <site name="track_edge_inner_043" type="box" pos="4.366762 0.80340743 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.8980456" rgba="1 1 1 1" />
+    <site name="track_edge_inner_044" type="box" pos="4.3294652 0.90587947 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.9416788" rgba="1 1 1 1" />
+    <site name="track_edge_inner_045" type="box" pos="4.2877341 1.0066271 0.006" size="0.057537213 0.025 0.001" euler="0 0 1.985312" rgba="1 1 1 1" />
+    <site name="track_edge_inner_046" type="box" pos="4.2416483 1.1054586 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.0289453" rgba="1 1 1 1" />
+    <site name="track_edge_inner_047" type="box" pos="4.1912953 1.2021858 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.0725785" rgba="1 1 1 1" />
+    <site name="track_edge_inner_048" type="box" pos="4.1367711 1.2966245 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.1162117" rgba="1 1 1 1" />
+    <site name="track_edge_inner_049" type="box" pos="4.0781794 1.3885951 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.1598449" rgba="1 1 1 1" />
+    <site name="track_edge_inner_050" type="box" pos="4.0156317 1.4779223 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.2034782" rgba="1 1 1 1" />
+    <site name="track_edge_inner_051" type="box" pos="3.9492472 1.5644363 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.2471114" rgba="1 1 1 1" />
+    <site name="track_edge_inner_052" type="box" pos="3.8791522 1.6479723 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.2907446" rgba="1 1 1 1" />
+    <site name="track_edge_inner_053" type="box" pos="3.8054801 1.7283712 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.3343779" rgba="1 1 1 1" />
+    <site name="track_edge_inner_054" type="box" pos="3.7283712 1.8054801 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.3780111" rgba="1 1 1 1" />
+    <site name="track_edge_inner_055" type="box" pos="3.6479723 1.8791522 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.4216443" rgba="1 1 1 1" />
+    <site name="track_edge_inner_056" type="box" pos="3.5644363 1.9492472 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.4652776" rgba="1 1 1 1" />
+    <site name="track_edge_inner_057" type="box" pos="3.4779223 2.0156317 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.5089108" rgba="1 1 1 1" />
+    <site name="track_edge_inner_058" type="box" pos="3.3885951 2.0781794 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.552544" rgba="1 1 1 1" />
+    <site name="track_edge_inner_059" type="box" pos="3.2966245 2.1367711 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.5961773" rgba="1 1 1 1" />
+    <site name="track_edge_inner_060" type="box" pos="3.2021858 2.1912953 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.6398105" rgba="1 1 1 1" />
+    <site name="track_edge_inner_061" type="box" pos="3.1054586 2.2416483 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.6834437" rgba="1 1 1 1" />
+    <site name="track_edge_inner_062" type="box" pos="3.0066271 2.2877341 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.727077" rgba="1 1 1 1" />
+    <site name="track_edge_inner_063" type="box" pos="2.9058795 2.3294652 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.7707102" rgba="1 1 1 1" />
+    <site name="track_edge_inner_064" type="box" pos="2.8034074 2.366762 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.8143434" rgba="1 1 1 1" />
+    <site name="track_edge_inner_065" type="box" pos="2.6994061 2.3995535 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.8579767" rgba="1 1 1 1" />
+    <site name="track_edge_inner_066" type="box" pos="2.5940733 2.4277773 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.9016099" rgba="1 1 1 1" />
+    <site name="track_edge_inner_067" type="box" pos="2.4876097 2.4513797 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.9452431" rgba="1 1 1 1" />
+    <site name="track_edge_inner_068" type="box" pos="2.380218 2.4703158 0.006" size="0.057537213 0.025 0.001" euler="0 0 2.9888763" rgba="1 1 1 1" />
+    <site name="track_edge_inner_069" type="box" pos="2.2721024 2.4845494 0.006" size="0.057537213 0.025 0.001" euler="0 0 3.0325096" rgba="1 1 1 1" />
+    <site name="track_edge_inner_070" type="box" pos="2.1634689 2.4940536 0.006" size="0.057537213 0.025 0.001" euler="0 0 3.0761428" rgba="1 1 1 1" />
+    <site name="track_edge_inner_071" type="box" pos="2.0545242 2.4988103 0.006" size="0.057537213 0.025 0.001" euler="0 0 3.119776" rgba="1 1 1 1" />
+    <site name="track_edge_inner_072" type="box" pos="1.110223e-16 2.5 0.006" size="2.003 0.025 0.001" euler="0 0 3.1415927" rgba="1 1 1 1" />
+    <site name="track_edge_inner_073" type="box" pos="-2.0545242 2.4988103 0.006" size="0.057537213 0.025 0.001" euler="0 0 -3.119776" rgba="1 1 1 1" />
+    <site name="track_edge_inner_074" type="box" pos="-2.1634689 2.4940536 0.006" size="0.057537213 0.025 0.001" euler="0 0 -3.0761428" rgba="1 1 1 1" />
+    <site name="track_edge_inner_075" type="box" pos="-2.2721024 2.4845494 0.006" size="0.057537213 0.025 0.001" euler="0 0 -3.0325096" rgba="1 1 1 1" />
+    <site name="track_edge_inner_076" type="box" pos="-2.380218 2.4703158 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.9888763" rgba="1 1 1 1" />
+    <site name="track_edge_inner_077" type="box" pos="-2.4876097 2.4513797 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.9452431" rgba="1 1 1 1" />
+    <site name="track_edge_inner_078" type="box" pos="-2.5940733 2.4277773 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.9016099" rgba="1 1 1 1" />
+    <site name="track_edge_inner_079" type="box" pos="-2.6994061 2.3995535 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.8579767" rgba="1 1 1 1" />
+    <site name="track_edge_inner_080" type="box" pos="-2.8034074 2.366762 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.8143434" rgba="1 1 1 1" />
+    <site name="track_edge_inner_081" type="box" pos="-2.9058795 2.3294652 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.7707102" rgba="1 1 1 1" />
+    <site name="track_edge_inner_082" type="box" pos="-3.0066271 2.2877341 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.727077" rgba="1 1 1 1" />
+    <site name="track_edge_inner_083" type="box" pos="-3.1054586 2.2416483 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.6834437" rgba="1 1 1 1" />
+    <site name="track_edge_inner_084" type="box" pos="-3.2021858 2.1912953 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.6398105" rgba="1 1 1 1" />
+    <site name="track_edge_inner_085" type="box" pos="-3.2966245 2.1367711 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.5961773" rgba="1 1 1 1" />
+    <site name="track_edge_inner_086" type="box" pos="-3.3885951 2.0781794 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.552544" rgba="1 1 1 1" />
+    <site name="track_edge_inner_087" type="box" pos="-3.4779223 2.0156317 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.5089108" rgba="1 1 1 1" />
+    <site name="track_edge_inner_088" type="box" pos="-3.5644363 1.9492472 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.4652776" rgba="1 1 1 1" />
+    <site name="track_edge_inner_089" type="box" pos="-3.6479723 1.8791522 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.4216443" rgba="1 1 1 1" />
+    <site name="track_edge_inner_090" type="box" pos="-3.7283712 1.8054801 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.3780111" rgba="1 1 1 1" />
+    <site name="track_edge_inner_091" type="box" pos="-3.8054801 1.7283712 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.3343779" rgba="1 1 1 1" />
+    <site name="track_edge_inner_092" type="box" pos="-3.8791522 1.6479723 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.2907446" rgba="1 1 1 1" />
+    <site name="track_edge_inner_093" type="box" pos="-3.9492472 1.5644363 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.2471114" rgba="1 1 1 1" />
+    <site name="track_edge_inner_094" type="box" pos="-4.0156317 1.4779223 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.2034782" rgba="1 1 1 1" />
+    <site name="track_edge_inner_095" type="box" pos="-4.0781794 1.3885951 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.1598449" rgba="1 1 1 1" />
+    <site name="track_edge_inner_096" type="box" pos="-4.1367711 1.2966245 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.1162117" rgba="1 1 1 1" />
+    <site name="track_edge_inner_097" type="box" pos="-4.1912953 1.2021858 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.0725785" rgba="1 1 1 1" />
+    <site name="track_edge_inner_098" type="box" pos="-4.2416483 1.1054586 0.006" size="0.057537213 0.025 0.001" euler="0 0 -2.0289453" rgba="1 1 1 1" />
+    <site name="track_edge_inner_099" type="box" pos="-4.2877341 1.0066271 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.985312" rgba="1 1 1 1" />
+    <site name="track_edge_inner_100" type="box" pos="-4.3294652 0.90587947 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.9416788" rgba="1 1 1 1" />
+    <site name="track_edge_inner_101" type="box" pos="-4.366762 0.80340743 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.8980456" rgba="1 1 1 1" />
+    <site name="track_edge_inner_102" type="box" pos="-4.3995535 0.69940606 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.8544123" rgba="1 1 1 1" />
+    <site name="track_edge_inner_103" type="box" pos="-4.4277773 0.59407332 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.8107791" rgba="1 1 1 1" />
+    <site name="track_edge_inner_104" type="box" pos="-4.4513797 0.48760974 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.7671459" rgba="1 1 1 1" />
+    <site name="track_edge_inner_105" type="box" pos="-4.4703158 0.38021796 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.7235126" rgba="1 1 1 1" />
+    <site name="track_edge_inner_106" type="box" pos="-4.4845494 0.27210242 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.6798794" rgba="1 1 1 1" />
+    <site name="track_edge_inner_107" type="box" pos="-4.4940536 0.16346891 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.6362462" rgba="1 1 1 1" />
+    <site name="track_edge_inner_108" type="box" pos="-4.4988103 0.054524234 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.5926129" rgba="1 1 1 1" />
+    <site name="track_edge_inner_109" type="box" pos="-4.4988103 -0.054524234 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.5489797" rgba="1 1 1 1" />
+    <site name="track_edge_inner_110" type="box" pos="-4.4940536 -0.16346891 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.5053465" rgba="1 1 1 1" />
+    <site name="track_edge_inner_111" type="box" pos="-4.4845494 -0.27210242 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.4617132" rgba="1 1 1 1" />
+    <site name="track_edge_inner_112" type="box" pos="-4.4703158 -0.38021796 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.41808" rgba="1 1 1 1" />
+    <site name="track_edge_inner_113" type="box" pos="-4.4513797 -0.48760974 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.3744468" rgba="1 1 1 1" />
+    <site name="track_edge_inner_114" type="box" pos="-4.4277773 -0.59407332 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.3308136" rgba="1 1 1 1" />
+    <site name="track_edge_inner_115" type="box" pos="-4.3995535 -0.69940606 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.2871803" rgba="1 1 1 1" />
+    <site name="track_edge_inner_116" type="box" pos="-4.366762 -0.80340743 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.2435471" rgba="1 1 1 1" />
+    <site name="track_edge_inner_117" type="box" pos="-4.3294652 -0.90587947 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.1999139" rgba="1 1 1 1" />
+    <site name="track_edge_inner_118" type="box" pos="-4.2877341 -1.0066271 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.1562806" rgba="1 1 1 1" />
+    <site name="track_edge_inner_119" type="box" pos="-4.2416483 -1.1054586 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.1126474" rgba="1 1 1 1" />
+    <site name="track_edge_inner_120" type="box" pos="-4.1912953 -1.2021858 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.0690142" rgba="1 1 1 1" />
+    <site name="track_edge_inner_121" type="box" pos="-4.1367711 -1.2966245 0.006" size="0.057537213 0.025 0.001" euler="0 0 -1.0253809" rgba="1 1 1 1" />
+    <site name="track_edge_inner_122" type="box" pos="-4.0781794 -1.3885951 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.9817477" rgba="1 1 1 1" />
+    <site name="track_edge_inner_123" type="box" pos="-4.0156317 -1.4779223 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.93811447" rgba="1 1 1 1" />
+    <site name="track_edge_inner_124" type="box" pos="-3.9492472 -1.5644363 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.89448124" rgba="1 1 1 1" />
+    <site name="track_edge_inner_125" type="box" pos="-3.8791522 -1.6479723 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.85084801" rgba="1 1 1 1" />
+    <site name="track_edge_inner_126" type="box" pos="-3.8054801 -1.7283712 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.80721478" rgba="1 1 1 1" />
+    <site name="track_edge_inner_127" type="box" pos="-3.7283712 -1.8054801 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.76358155" rgba="1 1 1 1" />
+    <site name="track_edge_inner_128" type="box" pos="-3.6479723 -1.8791522 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.71994832" rgba="1 1 1 1" />
+    <site name="track_edge_inner_129" type="box" pos="-3.5644363 -1.9492472 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.67631509" rgba="1 1 1 1" />
+    <site name="track_edge_inner_130" type="box" pos="-3.4779223 -2.0156317 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.63268185" rgba="1 1 1 1" />
+    <site name="track_edge_inner_131" type="box" pos="-3.3885951 -2.0781794 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.58904862" rgba="1 1 1 1" />
+    <site name="track_edge_inner_132" type="box" pos="-3.2966245 -2.1367711 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.54541539" rgba="1 1 1 1" />
+    <site name="track_edge_inner_133" type="box" pos="-3.2021858 -2.1912953 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.50178216" rgba="1 1 1 1" />
+    <site name="track_edge_inner_134" type="box" pos="-3.1054586 -2.2416483 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.45814893" rgba="1 1 1 1" />
+    <site name="track_edge_inner_135" type="box" pos="-3.0066271 -2.2877341 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.4145157" rgba="1 1 1 1" />
+    <site name="track_edge_inner_136" type="box" pos="-2.9058795 -2.3294652 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.37088247" rgba="1 1 1 1" />
+    <site name="track_edge_inner_137" type="box" pos="-2.8034074 -2.366762 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.32724923" rgba="1 1 1 1" />
+    <site name="track_edge_inner_138" type="box" pos="-2.6994061 -2.3995535 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.283616" rgba="1 1 1 1" />
+    <site name="track_edge_inner_139" type="box" pos="-2.5940733 -2.4277773 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.23998277" rgba="1 1 1 1" />
+    <site name="track_edge_inner_140" type="box" pos="-2.4876097 -2.4513797 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.19634954" rgba="1 1 1 1" />
+    <site name="track_edge_inner_141" type="box" pos="-2.380218 -2.4703158 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.15271631" rgba="1 1 1 1" />
+    <site name="track_edge_inner_142" type="box" pos="-2.2721024 -2.4845494 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.10908308" rgba="1 1 1 1" />
+    <site name="track_edge_inner_143" type="box" pos="-2.1634689 -2.4940536 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.065449847" rgba="1 1 1 1" />
+    <site name="track_edge_inner_144" type="box" pos="-2.0545242 -2.4988103 0.006" size="0.057537213 0.025 0.001" euler="0 0 -0.021816616" rgba="1 1 1 1" />
+    <site name="track_edge_inner_145" type="box" pos="-2.220446e-16 -2.5 0.006" size="2.003 0.025 0.001" euler="0 0 0" rgba="1 1 1 1" />
+  </worldbody>
+</mujocoinclude>

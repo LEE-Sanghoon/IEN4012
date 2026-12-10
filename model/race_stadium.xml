@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="race_stadium">
+  <compiler angle="radian" />
+  <option timestep="0.002" gravity="0 0 -9.81" />
+  <include file="race_track.xml" />
+  <include file="race_robot.xml" />
+</mujoco>
