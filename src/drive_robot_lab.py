@@ -230,7 +230,7 @@ def run(controller):
     """Run a student controller: Observation -> (left torque, right torque)."""
     parser = argparse.ArgumentParser(description="Run a LiDAR controller in WebViewer")
     parser.add_argument("--model", type=Path, default=Path(__file__).resolve().parent / "../model" / "race_stadium.xml")
-    parser.add_argument("--port", type=int, default=8080)
+    parser.add_argument("--port", type=int, default=8081)
     parser.add_argument("--camera", action="store_true", help="Provide front-camera RGB frames")
     args = parser.parse_args()
 
