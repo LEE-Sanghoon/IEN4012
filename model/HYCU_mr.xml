@@ -1,0 +1,79 @@
+<mujoco model="HYCU differential drive">
+
+  <option timestep="0.005" integrator="implicitfast" />
+
+  <visual>
+    <global offwidth="640" offheight="480" />
+    <headlight ambient=".5 .5 .5" />
+  </visual>
+
+  <asset>
+    <texture name="tiles" type="2d" builtin="checker" rgb1=".23 .28 .34" rgb2=".38 .44 .50" width="128" height="128" />
+    <material name="floor" texture="tiles" texrepeat="8 8" />
+  </asset>
+
+  <worldbody>
+    <light pos="0 0 4" dir="0 0 -1" />
+
+    <camera name="overview" pos="0 0 5" xyaxes="1 0 0 0 1 0" fovy="48" />
+
+    <geom name="floor" type="plane" size="2 1.5 .1" material="floor" />
+    
+    <geom name="east"  type="box" pos="2 0 .18"    size=".05 1.55 .18" />
+    <geom name="west"  type="box" pos="-2 0 .18"   size=".05 1.55 .18" />
+    <geom name="north" type="box" pos="0 1.5 .18"  size="2 .05 .18" />
+    <geom name="south" type="box" pos="0 -1.5 .18" size="2 .05 .18" />
+
+
+    <body name="obstacle" mocap="true" pos=".20 0 .13">
+      <geom name="block" type="box" size=".16 .27 .13" rgba=".92 .69 .14 1" />
+    </body>
+
+    <body name="target" mocap="true" pos="1.05 1.0 .14">
+      <geom name="marker" type="box" size=".06 .13 .14" contype="0" conaffinity="0" rgba=".95 .04 .04 1" />
+    </body>
+
+    <body name="robot" pos="-1.2 0 .06">
+      <freejoint name="base" />
+      <geom name="chassis"       type="box"    pos="0 0 .05"      size=".145 .09 .033" mass="1.1" rgba=".13 .59 .82 1" />
+      <geom name="camera_case"   type="box"    pos=".112 0 .105"  size=".026 .034 .02" mass=".03" rgba=".1 .85 .76 1" />
+      <geom name="rear_support"  type="sphere" pos="-.11 0 -.041" size=".019"          mass=".03" friction=".015 .001 .001" />
+      <geom name="front_support" type="sphere" pos=".11 0 -.04"   size=".019"          mass=".03" friction=".015 .001 .001" />
+
+      <camera name="front_camera" pos=".15 0 .105" xyaxes="0 -1 0 0 0 1" fovy="52" />
+
+      <!-- Rangefinders look along site +Z. Robot +X points forward. -->
+      <site name="ray_front" pos=".149 0 .048"     zaxis="1 0 0"      size=".008" rgba=".9 .95 1 1" />
+      <site name="ray_left"  pos=".149 .055 .048"  zaxis=".866 .5 0"  size=".007" />
+      <site name="ray_right" pos=".149 -.055 .048" zaxis=".866 -.5 0" size=".007" />
+
+      <body name="left_wheel" pos="0 .11 0">
+        <joint name="left_hinge" type="hinge" axis="0 1 0" damping=".015" armature=".003" />
+        <geom  name="left_tire" type="cylinder" size=".06 .019" zaxis="0 1 0" mass=".15" rgba=".07 .09 .12 1" />
+      </body>
+
+      <body name="right_wheel" pos="0 -.11 0">
+        <joint name="right_hinge" type="hinge" axis="0 1 0" damping=".015" armature=".003" />
+        <geom name="right_tire" type="cylinder" size=".06 .019" zaxis="0 1 0" mass=".15" rgba=".07 .09 .12 1" />
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <velocity name="left_motor"  joint="left_hinge"  kv="2" ctrlrange="-12 12" forcerange="-2 2" />
+    <velocity name="right_motor" joint="right_hinge" kv="2" ctrlrange="-12 12" forcerange="-2 2" />
+  </actuator>
+
+  <sensor>
+    <jointpos name="left_angle" joint="left_hinge" />
+    <jointvel name="left_speed" joint="left_hinge" />
+
+    <jointpos name="right_angle" joint="right_hinge" />
+    <jointvel name="right_speed" joint="right_hinge" />
+
+    <rangefinder name="front" site="ray_front" />
+    <rangefinder name="left"  site="ray_left" />
+    <rangefinder name="right" site="ray_right" />
+  </sensor>
+
+</mujoco>
